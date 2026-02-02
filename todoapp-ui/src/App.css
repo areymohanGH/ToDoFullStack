@@ -1,0 +1,72 @@
+.tasks {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 15px;
+  background-color: #f5f5f5;
+}
+.tasks:hover {
+  background-color: #f0ecec;
+}
+.input {
+  display: flex;
+  background-color: #dfdddd;
+  align-items: center;
+  padding: 3px;
+  margin-bottom: 10px;
+  gap: 3px;
+  border-radius: 15px;
+}
+
+.input input {
+  flex-grow: 1;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+}
+.input input:focus {
+    outline: none;
+}
+.inputBox {
+  padding: 10px;
+}
+
+.addBtn {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+}
+button {
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+button:hover {
+  opacity: 0.9;
+}
+.deleteBtn {
+  background-color: #e74c3c;
+  color: white;
+  border-radius: 15px;
+}
+.container {
+  background-color: rgb(216, 215, 214);
+  padding: 20px;
+  max-width: 500px;
+  width: 90%;
+  margin: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+li {
+  padding: 8px 0;
+}
